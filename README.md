@@ -492,6 +492,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Platforms for orchestrating, transforming, and managing data pipelines. Enables AI agents to interact with complex ETL/ELT workflows, unify disparate data sources, and drive automated data operations across cloud and hybrid environments.
 
+- <img height="12" width="12" src="https://demiton.io/favicon.ico" alt="Demiton Logo" /> [Demiton](https://demiton.io/mcp) - Identity-bound MCP server for Australian civil construction. Query public procurement data (AusTender, ABR, CKAN, BOM) and connected operational systems (ERP, payroll, field ops) in natural language via streamable HTTP. OAuth 2.1 + PKCE; free public tier.
 - <img height="12" width="12" src="https://connection.keboola.com/favicon.ico" alt="Keboola Logo" /> **[Keboola](https://github.com/keboola/keboola-mcp-server)**<sup><sup>⭐</sup></sup> - Build robust data workflows, integrations, and analytics on a single intuitive platform.
 
 <br />
